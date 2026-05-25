@@ -23,7 +23,7 @@ export function createTray(): Tray {
       click: () => openSettingsWindow()
     },
     {
-      label: '立即开始休息',
+      label: '休息',
       click: () => {
         restoreCursorForAll()
         startRestNow()
