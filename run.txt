@@ -1,0 +1,8 @@
+// 运行
+npm run dev
+
+// 打包
+npm run build:win
+
+// 发布
+gh release create v1.0.0 ./dist/rest-moment-1.0.0-setup.exe --title "休息一刻 v1.0.0" --notes "轻微优化"
